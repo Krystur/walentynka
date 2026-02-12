@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<title>OLIWCIA❤️</title>
+
+<style>
+body {
+    background: linear-gradient(to right, #ff9a9e, #fad0c4);
+    text-align: center;
+    font-family: Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 80px;
+    font-size: 40px;
+    color: white;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 20px;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin: 20px;
+}
+
+#yes {
+    background-color: #ff4d6d;
+    color: white;
+}
+
+#no {
+    background-color: #444;
+    color: white;
+    position: absolute;
+    left: 60%;
+    top: 60%;
+}
+
+img {
+    width: 250px;
+    margin-top: 30px;
+}
+
+#message {
+    font-size: 30px;
+    color: white;
+    margin-top: 20px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>OLIWCIU ROBACZKU CZY ZOSTANIESZ MOJĄ WALENTYNKĄ? ❤️</h1>
+
+<div id="gifContainer">
+    <img src="https://cdn.discordapp.com/attachments/1373116730322456648/1377055386317754543/attachment.gif?ex=698e5844&is=698d06c4&hm=c17f342dad8ee141f6916bfa6a0b25ab3283e97b630c744cc0e08080eb027040&" width="250">
+</div>
+
+<br>
+
+<button id="yes">TAK ❤️😚</button>
+<button id="no">NIE 😾</button>
+
+<p id="message"></p>
+
+<!-- Tutaj dodajemy audio z Jumpshare -->
+<audio id="loveMusic" src="https://parallel-green-raxml5d9my.edgeone.app/HAPPY%20HAPPY%20HAPPY%20_%20TikTok%20sound%20effect%20-%20(320%20Kbps).mp3" loop></audio>
+
+<script>
+const noBtn = document.getElementById("no");
+const yesBtn = document.getElementById("yes");
+const message = document.getElementById("message");
+const loveMusic = document.getElementById("loveMusic");
+
+noBtn.addEventListener("mouseover", function() {
+    const x = Math.random() * (window.innerWidth - 150);
+    const y = Math.random() * (window.innerHeight - 80);
+    noBtn.style.left = x + "px";
+    noBtn.style.top = y + "px";
+});
+
+yesBtn.addEventListener("click", function() {
+    message.innerHTML = "YUUPI YUUUPI❤️ Kocham Cię!!! 💕";
+    document.body.style.background = "#ff4d6d";
+
+    const container = document.getElementById("gifContainer");
+
+    // Tutaj pozostawiamy wszystkie GIFy
+    container.innerHTML = `
+        <img src="https://media3.giphy.com/media/v1.Y2lkPTc5MGI3NjExaGk0YWY5OHl1Ymt0cmNoeGc5dTVjcjY0d3N6NnRkbGgwdXk2am10NCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/T70hpBP1L0N7U0jtkq/giphy.gif" width="200">
+        <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExdWV5cG9hcW1sZWpkcTV6YWE1OXJtejJjdXBubmdwcGd2ZzQ3dDJsYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/depezUGsaffMgzHUyP/giphy.gif" width="200">
+        <img src="https://media1.tenor.com/m/WtBhGumYlz8AAAAC/おしりペンペン-あっかんべー.gif" width="200">
+    `;
+
+    // Odtwarzamy muzykę
+    loveMusic.play();
+});
+</script>
+
+</body>
+</html>
